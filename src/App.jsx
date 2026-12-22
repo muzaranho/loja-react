@@ -9,7 +9,6 @@ const products = [
   { id: 4, name: 'Quadro Abstrato', price: 'R$ 159,99', image: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80', rating: 4.7 },
   { id: 5, name: 'Relógio de Parede', price: 'R$ 89,99', image: 'https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80', rating: 4.4 },
   { id: 6, name: 'Porta-velas', price: 'R$ 69,99', image: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80', rating: 4.3 },
-  { id: 7, name: 'Verdinha', price: 'R$ 9,99', image: 'https://s2-oglobo.glbimg.com/vfJOS0q0zZW-eUb8vR5tBz7kKwk=/0x0:4724x3143/1008x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2022/b/5/bnzZYkQSOz4E69oA2KKg/98714982-a-man-prepares-a-marijuana-cigarette-during-a-4-20-rally-to-commemorate-the-world-cannabis.jpg', rating: 5.0 },
 ]
 
 export default function LojaMuza() {
